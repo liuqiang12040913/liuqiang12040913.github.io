@@ -45,6 +45,11 @@ export const site = {
       html: `Received the <strong><span style="color: red;">NSF CAREER Award</span></strong>: CAREER: Trustworthy AI-Native Network Autonomy in Open Radio Access Networks. Thanks for the generous support from NSF.`,
     },
     {
+      date: "[2026/12]",
+      tag: "Paper",
+      html: `Our paper (<strong>AdaptiveOn</strong>) on Deterministic Round-Trip Networking in 5G has been accepted to <strong>IEEE INFOCOM 2027</strong>! Congratulations to Xiaomeng Li, Ming Zhao, and our collaborator Prof. Hongwei Zhang.`,
+    },
+    {
       date: "[2026/11]",
       tag: "Other",
       html: `Dr. Liu is elevated to <strong>IEEE Senior Member</strong>, in recognition of professional standing and contributions in wireless networking and AI.`,
