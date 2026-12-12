@@ -47,7 +47,7 @@ export const site = {
     {
       date: "[2026/12]",
       tag: "Service",
-      html: `<strong>Call for Papers</strong>: Dr. Liu is co-chairing the <strong>D-CAPS 2027</strong> workshop (Data, Computing, and Communication Infrastructure for Autonomous Physical Systems), co-located with IEEE MOST 2027 at Cal Poly Pomona, CA on April 4, 2027. Paper deadline: Feb 12, 2027. <a href="https://int-lab.github.io/dcaps2027/" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-800">Workshop website</a>.`,
+      html: `<strong>Call for Papers</strong>: The <strong>D-CAPS 2027</strong> workshop on Data, Computing, and Communication Infrastructure for Autonomous Physical Systems will be held with IEEE MOST 2027 at Cal Poly Pomona, CA on April 4, 2027. Submissions are due Feb 12, 2027. See the <a href="https://int-lab.github.io/dcaps2027/" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-800">workshop website</a> for details.`,
     },
     {
       date: "[2026/12]",
