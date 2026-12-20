@@ -46,6 +46,11 @@ export const site = {
     },
     {
       date: "[2026/12]",
+      tag: "Other",
+      html: `New open-source project: <strong>RFSoC-UE</strong>, a self-contained 5G NR UE on a single AMD RFSoC 4x2 board, integrating the radio transceiver, baseband modem, protocol stack, and IP applications without an external host computer. In over-the-air tests it achieves TCP throughput and idle RTT comparable to commercial 5G smartphones (40 MHz, single layer). Source code and ready-to-deploy board packages are available on <a href="https://github.com/int-lab/rfsoc-ue-public" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-800">GitHub</a>.`,
+    },
+    {
+      date: "[2026/12]",
       tag: "Service",
       html: `<strong>Call for Papers</strong>: The <strong>D-CAPS 2027</strong> workshop on Data, Computing, and Communication Infrastructure for Autonomous Physical Systems will be held with IEEE MOST 2027 at Cal Poly Pomona, CA on April 4, 2027. Submissions are due Feb 12, 2027. See the <a href="https://int-lab.github.io/dcaps2027/" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-800">workshop website</a> for details.`,
     },
