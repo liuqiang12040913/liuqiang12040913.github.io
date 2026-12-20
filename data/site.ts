@@ -47,7 +47,7 @@ export const site = {
     {
       date: "[2026/12]",
       tag: "Other",
-      html: `New open-source project: <strong>RFSoC-UE</strong>, a self-contained 5G NR UE on a single AMD RFSoC 4x2 board, integrating the radio transceiver, baseband modem, protocol stack, and IP applications without an external host computer. In over-the-air tests it achieves TCP throughput and idle RTT comparable to commercial 5G smartphones (40 MHz, single layer). Source code and ready-to-deploy board packages are available on <a href="https://github.com/int-lab/rfsoc-ue-public" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-800">GitHub</a>.`,
+      html: `Released <strong>RFSoC-UE</strong>, an open-source self-contained 5G UE on a single AMD RFSoC 4x2 board. Code and board packages on <a href="https://github.com/int-lab/rfsoc-ue-public" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-800">GitHub</a>.`,
     },
     {
       date: "[2026/12]",
