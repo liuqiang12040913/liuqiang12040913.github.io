@@ -47,7 +47,7 @@ export const site = {
     {
       date: "[2026/12]",
       tag: "Other",
-      html: `Released <strong>RFSoC-UE</strong>, an open-source self-contained 5G UE on a single AMD RFSoC 4x2 board. Code and board packages on <a href="https://github.com/int-lab/rfsoc-ue-public" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-800">GitHub</a>.`,
+      html: `We released <strong>RFSoC-UE</strong>, an open-source self-contained 5G UE on a single AMD RFSoC 4x2 board. Code and board packages on <a href="https://github.com/int-lab/rfsoc-ue-public" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-800">GitHub</a>.`,
     },
     {
       date: "[2026/12]",
